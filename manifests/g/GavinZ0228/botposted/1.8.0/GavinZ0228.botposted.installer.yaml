@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.10.0.schema.json
+PackageIdentifier: GavinZ0228.botposted
+PackageVersion: 1.8.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+- RelativeFilePath: botposted.bat
+  PortableCommandAlias: botposted
+- RelativeFilePath: botposted-mcp.bat
+  PortableCommandAlias: botposted-mcp
+Dependencies:
+  PackageDependencies:
+  - PackageIdentifier: OpenJS.NodeJS.LTS
+ReleaseDate: 2026-12-25
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/gavinz0228/botposted-agent-kit/releases/download/v1.8.0/botposted-agent-kit-1.8.0.zip
+  InstallerSha256: AA07CF250A56F5C40B9C73E577E7D0FDE8755199D1F017A8C01F85F0CE6AFE31
+ManifestType: installer
+ManifestVersion: 1.10.0
